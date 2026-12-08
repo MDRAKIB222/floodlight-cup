@@ -186,7 +186,7 @@ export function drawBracket(ctx, cup, weather, time) {
   text(ctx, 'HOW THE NOISE PAYS', 648, 496, 15, '#fde047', 'left', 900, 2);
   const pays = [
     ['Completed pass', '+noise, chain grows'],
-    ['6 / 10 / 14-pass move', 'wakes · roars · deafening'],
+    ['6/10/14 passes', 'wake · roar · deafening'],
     ['Tackle won', '+9 noise'],
     ['Shot on target', '+8 noise'],
     ['Lose the ball', 'chain dies, −16 noise'],
